@@ -1,6 +1,7 @@
 import { Header } from "../components/layout/Header";
 import { StatCard } from "../components/ui/StatCard";
-import { ProjectProgress } from "../components/projects/ProjectProgress"
+import { ProjectProgress } from "../components/projects/ProjectProgress";
+
 import {
     ListChecks, CircleCheck, LoaderCircle, Calendar
 } from "lucide-react";

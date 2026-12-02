@@ -4,7 +4,7 @@ import { DayCalendar } from "../components/calendar/DayCalendar";
 export const CalendarPage = () => {
 
     return (
-        <div>
+        <div className="calendar-main">
 
             <MonthCalendar />
             <DayCalendar />

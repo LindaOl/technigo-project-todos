@@ -12,3 +12,22 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+
+:root {
+  /*Coloring*/
+  --light-grey: #d1d1d1;
+  --purple-background: #8050c82a;
+  --purple-fill: #8050c8;
+  --pink-background: #c850c22a;
+  --pink-fill: #c850c2;
+  --blue-background: #5076c82a;
+  --blue-fill: #5076c8;
+  --green-background: #50c8642a;
+  --green-fill: #50c864;
+
+  /*Font and fontstyling*/
+  --main-font: #100a1f;
+  --daily-task-list-font-size: 1.2rem;
+  --daily-task-list-weight: 600;
+}
