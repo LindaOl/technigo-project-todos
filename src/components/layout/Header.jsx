@@ -1,10 +1,10 @@
 import { Bell } from "lucide-react";
 
-export const Header = () => {
+export const Header = ({ title }) => {
 
     return (
         <header className="overview-header">
-            <h1>Overview</h1>
+            <h1>{title}</h1>
             <Bell
                 className="notification-icon"
                 size={30}

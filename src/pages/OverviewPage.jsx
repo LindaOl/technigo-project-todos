@@ -11,7 +11,7 @@ export const Overview = () => {
 
     return (
         <div>
-            <Header />
+            <Header title="Overview" />
             <section className="overview-content">
                 <div className="stats">
                     <StatCard

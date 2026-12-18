@@ -15,8 +15,9 @@ body {
 
 
 :root {
-  /*Coloring*/
+  /* Coloring */
   --light-grey: #d1d1d1;
+  --medium-grey: #777582;
   --purple-background: #8050c82a;
   --purple-fill: #8050c8;
   --pink-background: #c850c22a;
@@ -25,9 +26,20 @@ body {
   --blue-fill: #5076c8;
   --green-background: #50c8642a;
   --green-fill: #50c864;
+  --primary-color: var(--purple-fill);
+  --success-color: var(--green-fill);
 
-  /*Font and fontstyling*/
+  --white: #ffffff;
+  --surface-background: #f7f7fa;
+  --secondary-font: #777582;
+
+  /* Font and fontstyling */
   --main-font: #100a1f;
   --daily-task-list-font-size: 1.2rem;
   --daily-task-list-weight: 600;
+
+  /* Styling */
+  --box-shadow: rgba(0, 0, 0, 0.178) 0px 5px 15px;
+  --border-radius: 15px;
+  --border-radius-form: 8px;
 }

@@ -6,12 +6,15 @@ export const StatCard = ({
 }) => {
     return (
         <article className={`stat-card ${className}`}>
-            {icon}
+
 
             <div className="stat-card-info">
                 <h2>{number}</h2>
                 <p>{title}</p>
             </div>
+
+            {icon}
+
         </article>
     );
 };
