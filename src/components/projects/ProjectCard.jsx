@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
-import {
-    SquarePen
-} from "lucide-react";
+
+import { SquarePen } from "lucide-react";
 
 import { ProgressCircle } from "../ui/ProgressCircle";
 

@@ -5,6 +5,7 @@ import { CalendarPage } from "../pages/CalendarPage";
 import { TasksPage } from "../pages/TasksPage";
 import { AddTaskPage } from "../pages/AddTaskPage";
 import { SettingsPage } from "../pages/SettingsPage";
+import { ProjectDetailPage } from "../pages/ProjectDetailPage";
 
 export const routes = [
     <Route
@@ -31,5 +32,10 @@ export const routes = [
         key="settings"
         path="/settings"
         element={<SettingsPage />}
+    />,
+    <Route
+        key="projectdetails"
+        path="/project/:id"
+        element={<ProjectDetailPage />}
     />
 ];

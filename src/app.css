@@ -8,6 +8,14 @@
 }
 
 
+ul,
+ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
 /*Overview*/
 .overview-header {
     display: flex;
@@ -35,22 +43,25 @@
     gap: 1rem
 }
 
+
 .stat-card {
     display: flex;
     flex-direction: row;
-    align-items: top;
+    align-items: flex-start;
     padding: 1rem;
     border-radius: 15px;
     fill: none;
     stroke-width: 2;
 }
 
+
 .stat-card h2 {
     font-size: 1.8em;
 }
 
+
 .stat-card h2,
-p {
+.stat-card p {
     margin: 0;
     line-height: 100%;
     padding-bottom: 0.5rem;
@@ -111,16 +122,18 @@ p {
 
 }
 
+
 .project-progress-container h1 {
     margin: 1rem 0 0 0;
 }
+
 
 .project-card {
     display: flex;
     padding: 1rem;
     border: 1px solid var(--light-grey);
     border-radius: 15px;
-    align-items: top;
+    align-items: flex-start;
     gap: 1rem;
     text-decoration: none;
     cursor: pointer;
@@ -134,9 +147,10 @@ p {
     color: var(--main-font)
 }
 
+
 .project-card h2,
-h3,
-p {
+.project-card h3,
+.project-card p {
     margin: 0;
 }
 
@@ -146,6 +160,7 @@ p {
     padding-bottom: 0;
 }
 
+
 .progress-circle {
     display: flex;
     align-items: center;
@@ -154,13 +169,14 @@ p {
 
 .project-icon-container {
     display: flex;
-    align-items: top;
+    align-items: flex-start;
     background-color: var(--purple-background);
     height: 50%;
     width: 15%;
     padding: 0.5rem;
     border-radius: 15px;
 }
+
 
 .project-card-info {
     width: 60%;
@@ -182,6 +198,7 @@ p {
     width: 100%;
     padding: 1rem;
 }
+
 
 .calendar-month-container {
     align-items: center;
@@ -211,6 +228,7 @@ p {
     padding-bottom: 1rem;
 }
 
+
 .daily-tasks-header h2 {
     margin: 0;
 }
@@ -227,6 +245,7 @@ p {
     border-radius: 15px;
 }
 
+
 .daily-tasklist-container ul {
     padding: 0;
 }
@@ -235,13 +254,13 @@ p {
 .daily-tasklist-container li {
     display: flex;
     border-bottom: 1px solid var(--light-grey);
-    list-style: none;
+
     align-items: center;
     padding-bottom: 0.5rem;
 }
 
 
-label {
+.daily-task-checkbox-label {
     position: relative;
     display: inline-flex;
     height: 15px;
@@ -249,7 +268,8 @@ label {
     padding-right: 2rem;
 }
 
-input {
+
+.daily-task-checkbox-input {
     inset: 0;
     width: 100%;
     height: 100%;
@@ -257,12 +277,86 @@ input {
     position: absolute;
 }
 
+
 .daily-tasklist-container span {
     font-size: var(--daily-task-list-font-size);
     font-weight: var(--daily-task-list-weight);
 }
 
 
+/* Project details page */
+.completed-tasks-list {
+    color: var(--light-grey);
+}
+
+
+/* Remove default list style on Project details page */
+.completed-tasks,
+.listed-tasks {
+    padding: 0;
+    margin: 0;
+}
+
+
+.completed-tasks-list {
+    color: var(--light-grey);
+}
+
+
+/* Hide default checkmark and style new for checked/unchecked */
+.task-checkbox,
+.completed-task-checkbox {
+    appearance: none;
+    width: 1.15em;
+    height: 1.15em;
+    margin: 0 0.5rem 0 0.5rem;
+    background-color: white;
+    border: 0.15em solid var(--light-grey);
+    border-radius: 0.25em;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+
+/* Create the uncompleted checkmark */
+.task-checkbox:checked::after {
+    content: "";
+    display: block;
+    width: 0.3em;
+    height: 0.6em;
+    border: solid white;
+    border-width: 0 0.15em 0.15em 0;
+    transform: translate(0.3em, 0.05em) rotate(45deg);
+}
+
+
+/* Hover */
+.task-checkbox:hover,
+.completed-task-checkbox:hover {
+    outline: 2px solid var(--purple-fill);
+    outline-offset: 3px;
+}
+
+
+/* When task is checked */
+.completed-task-checkbox:checked {
+    background-color: var(--light-grey);
+    border-color: var(--light-grey);
+}
+
+
+/* Create the checked checkmark */
+.completed-task-checkbox:checked::after {
+    content: "";
+    display: block;
+    width: 0.3em;
+    height: 0.6em;
+    border: solid white;
+    border-width: 0 0.15em 0.15em 0;
+    transform: translate(0.3em, 0.05em) rotate(45deg);
+}
+
+/*END hide default checkmark and style new*/
 
 
 /*Navigation*/
@@ -290,6 +384,7 @@ input {
     text-decoration: none;
     color: var(--main-font);
 }
+
 
 .add-link {
     padding: 0.2rem 0;

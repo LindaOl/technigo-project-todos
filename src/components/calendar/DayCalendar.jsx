@@ -15,15 +15,21 @@ export const DayCalendar = () => {
             <div className="daily-tasklist-container">
                 <ul>
                     <li>
-                        <label>
-                            <input type="checkbox" >
+                        <label className="daily-task-checkbox-label">
+                            <input
+                                type="checkbox"
+                                className="daily-task-checkbox"
+                            >
                             </input>
                         </label>
                         <span>Buy presents</span>
                     </li>
                     <li>
-                        <label>
-                            <input type="checkbox" >
+                        <label className="daily-task-checkbox-label">
+                            <input
+                                type="checkbox"
+                                className="daily-task-checkbox-input"
+                            >
                             </input>
                         </label>
                         <span>Order Balloons</span>
